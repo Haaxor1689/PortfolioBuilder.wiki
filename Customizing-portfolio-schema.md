@@ -28,3 +28,7 @@ Because of that the schema used for portfolio XML validation is also used as a s
 ## Form transformation
 
 Source: [here](https://github.com/Haaxor1689/PortfolioBuilder/blob/master/transformations/formTransform.xsl)
+
+## Providing custom schema
+
+You can supply your own schema in [customization section](https://haaxor1689.github.io/PortfolioBuilder/#customization). After choosing a file, select **Upload custom schema** to rebuilt the form with your modifications. From this moment all [imported XML's and before any export transformation](https://github.com/Haaxor1689/PortfolioBuilder/wiki/Exporting), both XML import and form export will be validated using this schema you provided.
