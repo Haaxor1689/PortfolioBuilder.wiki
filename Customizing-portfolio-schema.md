@@ -1,5 +1,3 @@
-# Customizing portfolio schema
-
 Here you can find info on how to customize portfolio schema to be used as custom schema source in app's pipeline.
 
 ## Default Schema
