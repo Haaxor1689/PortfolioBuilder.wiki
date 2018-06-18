@@ -11,6 +11,10 @@ Here you can find info on how to customize portfolio schema to be used as custom
 Because of that the schema used for portfolio XML validation is also used as a source for transformation that generates [builder form](https://haaxor1689.github.io/PortfolioBuilder/#builder) on the website, there are some limitations and rules you should follow.
 
 - **xs:element** and **xs:attribute names** are the exact names as form **labels**
+- **Only xs:sequence** is supported as contents of `xs:complexType`
+- To create **sections** containing more fields use `xs:element` with `ref` attribute
+- To create **form fields** use `xs:element` with `name` and `type` attributes
+- **Attributes** are looked up from `xs:attribute` of custom `xs:complexType` by matching `type`
 - Fields are marked as **required** if their schema xs:element declaration contains **minOccurs="0"**
 - Attribute fields are marked as **required** if their schema xs:attribute declaration contains **use="required"**
 - Fields are marked as **template** if their xs:element declaration contains **maxOccurs="unbound"**
